@@ -13,7 +13,7 @@ Power BI — data modeling, visuals, report design
 DAX — custom measures (Total Revenue, MOM Revenue, Total Income, etc.)
 Power Query — data cleaning and shaping
 🖼️ Dashboard Preview
-Executive Dashboard
+###Executive Dashboard
 
 Tracks Total Revenue (£101.01M), Total Income (£109.70M), and Total Transactions (20K), broken down by channel, branch city, transaction type, and time.
 
@@ -43,3 +43,16 @@ Monitor late payment trends as a leading risk indicator, not just an income sour
 Investigate drivers behind the "Poor" customer rating segment to inform retention strategy.
 # Bank--analytics-dashboard
 Power BI dashboard analyzing bank revenue, product performance, and customer segments using DAX
+## Dashboard Preview
+### Executive Dashboard
+<ing Src="./EXECUTIVE_DASHBOARD.png"
+alt="Executive Dashboard">
+
+### Product Dashboard
+
+<img src="./Product_Dashboard.png"
+alt="Product Dashboard">
+
+###Customer Dashboard
+<img src="./Customer_Dashboard.png
+alt="Customer Dashboard">
